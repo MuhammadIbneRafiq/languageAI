@@ -12,9 +12,9 @@
    - `preparation_results.json`, `preparation_summary.csv`
  - **`models/`**: saved checkpoints (including `*.safetensors`) and tokenizer/config files
  - **`results/`**: metrics and outputs (JSON/CSV summaries)
- - **`data/`** (if included): raw CSVs used to generate splits
+ - **`data/`** (NOT included): raw CSVs used to generate splits directly from canvas, put to gitignore due to storage limitations
  
- Download what you need and place the folders at the repo root (e.g., `./experiments`, `./models`, `./results`, `./data`).
+ Download what you need and place the folders at the repo root (e.g., `./experiments`, `./models`, `./results`).
  
  ## Setup
  
